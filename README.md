@@ -4,11 +4,17 @@
 
 The bilingual website for ENCO MISR, an Egyptian engineering and construction company covering studies, planning, execution and project management. It has a content admin panel.
 
-![Home](images/screenshot-1.png)
+![Home page](images/home.png)
 
 <p>
-  <img src="images/screenshot-2.png" width="70%" alt="Selected work">
-  <img src="images/mobile.png" width="25%" alt="Mobile">
+  <img src="images/process.png" width="49%" alt="Process section">
+  <img src="images/statement.png" width="49%" alt="Statement section">
+</p>
+
+<p align="center">
+  <img src="images/mobile-1.png" width="30%" alt="Mobile home">
+  <img src="images/mobile-2.png" width="30%" alt="Mobile projects">
+  <img src="images/mobile-3.png" width="30%" alt="Mobile numbers">
 </p>
 
 ## Features
