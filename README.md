@@ -1,4 +1,4 @@
-# 🏗️ ENCO MISR: Engineering & Construction Company Website
+# ENCO MISR: Engineering & Construction Company Website
 
 **Live:** https://encomisr.com.eg
 
@@ -26,4 +26,4 @@ The bilingual website for ENCO MISR, an Egyptian engineering and construction co
 ## Tech stack
 Next.js · TypeScript · Prisma · Tailwind CSS · Caddy · PM2
 
-> 🔒 **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
+> **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
